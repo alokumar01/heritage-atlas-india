@@ -1,9 +1,12 @@
-# Heritage Atlas India
+# Heritage Atlas India: Explore India's Heritage State by State
 
-## Ideas that showcase the rich cultural heritage and traditions of India
+> A Django-powered cultural heritage explorer for India's states, history,
+> heritage places, festivals, traditional arts and crafts, and regional food.
 
-Heritage Atlas India is a digital exploration platform that lets visitors
-discover India's cultural heritage state by state.
+![The Taj Mahal at sunrise, introducing India's cultural heritage](static/images/home-hero.jpeg)
+
+Heritage Atlas India is a digital exploration platform for discovering India's
+cultural heritage state by state.
 
 The project brings together heritage places, festivals, traditional arts and
 crafts, regional food, and historical events in one responsive experience.

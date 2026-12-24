@@ -1,7 +1,7 @@
 {
   "name": "heritage-atlas-india",
   "version": "1.0.0",
-  "description": "A digital platform for exploring India's cultural heritage, history, traditions, arts, food, festivals and important heritage locations through state-wise exploration.",
+  "description": "A Django-powered India heritage explorer for state-wise history, culture, festivals, arts, food and heritage places.",
   "main": "index.js",
   "directories": {
     "doc": "docs"
@@ -13,7 +13,15 @@
     "type": "git",
     "url": "git+https://github.com/alokumar01/heritage-atlas-india.git"
   },
-  "keywords": [],
+  "keywords": [
+    "india",
+    "indian-heritage",
+    "indian-culture",
+    "cultural-heritage",
+    "heritage-sites",
+    "django",
+    "django-project"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
