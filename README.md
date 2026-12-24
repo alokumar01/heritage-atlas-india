@@ -403,3 +403,10 @@ Heritage Atlas India is a Django-based cultural heritage exploration project.
 It includes state-wise pages, related cultural content, an interactive map,
 admin management, and responsive layouts. Content and image coverage can
 continue to grow.
+
+---
+
+## Connect
+
+For questions or feedback about the project, connect with me on
+[LinkedIn](https://www.linkedin.com/in/alokumar01/).
