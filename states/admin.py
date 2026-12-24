@@ -176,7 +176,7 @@ class FoodAdmin(admin.ModelAdmin):
         'name',
     )
 
-    list_per_page = 20  
+    list_per_page = 20
 
 
 @admin.register(HistoricalEvent)

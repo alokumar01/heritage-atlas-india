@@ -92,9 +92,12 @@ heritage-atlas-india/
 │   ├── js/
 │   ├── src/                        Tailwind input stylesheet
 │   └── images/                     Site hero and map assets
+├── docs/
+│   └── project-plan.md
 ├── media/                          User-uploaded model images (local, ignored)
 ├── staticfiles/                    collectstatic output (generated, ignored)
 ├── manage.py
+├── research.md                     Project requirements and vision
 ├── package.json
 ├── package-lock.json
 ├── requirements.txt
